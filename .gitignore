@@ -1,0 +1,25 @@
+# Compiled / Build artifacts
+target/
+backend/target/
+frontend/dist/
+frontend/node_modules/
+frontend/.vite/
+
+# Environment & local configuration
+.env
+*.local
+application-local.properties
+
+# Uploaded files, generated PDFs, temp conversion dirs
+storage/
+uploads/
+outputs/
+temp/
+*.log
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
